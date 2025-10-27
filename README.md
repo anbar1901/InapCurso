@@ -1,2 +1,3 @@
 # InapCurso
-Curos de INAP de programación con IA
+Curso de INAP de programación con IA
+OCTUBRE NOVIEMBRE 2025 
